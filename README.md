@@ -7,7 +7,7 @@
 
 | 사용자 | 기능 |
 | --- | --- |
-| 후원자 | 회원가입·로그인(JWT), 프로젝트 목록·상세 조회, 후원·결제, 마이페이지 |
+| 후원자 | 회원가입·로그인, 프로젝트 목록·상세 조회, 후원·결제, 마이페이지 |
 | 창작자 | 프로젝트 신청·수정, 후원 현황 확인 |
 | 관리자 | 프로젝트 신청 승인, 민원 목록·처리 상태 관리, 알림 |
 
@@ -15,7 +15,7 @@
 
 | 구분 | 기술 |
 | --- | --- |
-| Backend | Java 8, Spring Boot 2.5, Spring Security, JWT |
+| Backend | Java 8, Spring Boot 2.5 |
 | DB | MySQL, Spring Data JPA, MyBatis |
 | Frontend | HTML, CSS, JavaScript |
 | Build | Maven |
